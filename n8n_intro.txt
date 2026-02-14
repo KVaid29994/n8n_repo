@@ -1,0 +1,4 @@
+WHat is n8N?
+- tool to build workflow autoamtion
+
+why n8n? -- easy integration with third party tools
